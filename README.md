@@ -34,6 +34,6 @@ Originale inviato alla rivista Elettronica In
   
   -> Commentato Serial.begin(115200);
   
-  Grafici highcharts ( http://www.highcharts.com/ )   
+  Grafici highcharts ( http://www.highcharts.com/ )
   
   Notifica Pushetta ( http://www.pushetta.com/ ) 
